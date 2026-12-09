@@ -1,10 +1,10 @@
-# Stock Photo Trends 2026 — Holiday Demand vs Supply (CyberStock Research)
+# Stock Photo Trends 2027 — Holiday Demand vs Supply (CyberStock Research)
 
-**Stock photo trends 2026 measured, not guessed: 100 Shutterstock trend terms, their library sizes, 1,060 Adobe Stock top files and a tested breakout model.** Open data, a Colab notebook and two PDFs (report + working paper) from [CyberStock Discover](https://cyberstock.lol/adobe-stock-trends?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2026).
+**Stock photo trends 2027 measured, not guessed: 100 Shutterstock trend terms, their library sizes, 1,060 Adobe Stock top files and a tested breakout model.** Open data, a Colab notebook and two PDFs (report + working paper) from [CyberStock Discover](https://cyberstock.lol/adobe-stock-trends?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2027).
 
 > **At a glance (week ending 2026-11-29):** 52 of 100 trending terms were seasonal · median library behind a trending term 3,824,801 files · median stay of a photo in Adobe Stock's top 1,000: 146 days · breakout model AUC 0.799, top-10 hit rate 26.9% vs 7.2% base rate.
 
-[Open the notebook in Google Colab](https://colab.research.google.com/github/bnprt-lab/stock-photo-trends-2026/blob/main/stock_photo_trends_2026.ipynb) · [Report PDF](stock-photo-trends-2026-report.pdf) · [Working paper PDF](stock-photo-trends-2026-paper.pdf) · [Live weekly trends](https://cyberstock.lol/adobe-stock-trends?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2026)
+[Open the notebook in Google Colab](https://colab.research.google.com/github/bnprt-lab/stock-photo-trends-2027/blob/main/stock_photo_trends_2027.ipynb) · [Report PDF](stock-photo-trends-2027-report.pdf) · [Working paper PDF](stock-photo-trends-2027-paper.pdf) · [Live weekly trends](https://cyberstock.lol/adobe-stock-trends?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2027)
 
 ## What this repository contains
 
@@ -13,11 +13,11 @@
 | `data/shutterstock_trends_2026-11-29.csv` | 100 Shutterstock trend terms: rank, volume vs usual, library size, opportunity index |
 | `data/breakout_forecast_2026-11-29.csv` | CyberStock Discover breakout model output for the same week |
 | `data/adobe_top1000_survival.csv` | Kaplan–Meier curve: share of Adobe Stock top-1,000 photos still ranked after t days |
-| `stock_photo_trends_2026.ipynb` | Reproduces every table and chart below |
-| `stock-photo-trends-2026-report.pdf` | 8-page industry report |
-| `stock-photo-trends-2026-paper.pdf` | 3-page working paper (method, results, limitations, references) |
+| `stock_photo_trends_2027.ipynb` | Reproduces every table and chart below |
+| `stock-photo-trends-2027-report.pdf` | 8-page industry report |
+| `stock-photo-trends-2027-paper.pdf` | 3-page working paper (method, results, limitations, references) |
 
-## Stock photo trends 2026: the biggest demand spikes
+## Stock photo trends 2027: the biggest demand spikes
 
 | Term | Volume vs usual | Files in library |
 |---|---|---|
@@ -60,7 +60,7 @@ NVIDIA, Jensen Huang and the Grinch are a brand, a person and a character: **edi
 1. Shoot the specific scene, not the season: "christmas backgrounds" scores 0.29, "advent calendar" 173.
 2. Upload before the peak: popular files keep their place for months.
 3. Filter out brands, people and characters before you plan commercial work.
-4. Turn the chosen trend into a ranked keyword list with the [free microstock keyword tool](https://cyberstock.lol/free-microstock-keyword-tool?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2026).
+4. Turn the chosen trend into a ranked keyword list with the [free microstock keyword tool](https://cyberstock.lol/free-microstock-keyword-tool?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2027).
 
 ## Method and limitations
 
@@ -68,6 +68,6 @@ One week of Shutterstock demand; "volume vs usual" is Shutterstock's relative in
 
 ## About
 
-CyberStock Research is the data team of [CyberStock](https://cyberstock.lol/?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2026), an AI keywording and upload tool for stock contributors. Author: Alex Bonapart, internationally published fashion photographer and CyberStock founder. Data source: CyberStock Discover (561,966 files tracked across 661 ranking lists and 5 agencies).
+CyberStock Research is the data team of [CyberStock](https://cyberstock.lol/?utm_source=github&utm_medium=repo&utm_campaign=research-stock-photo-trends-2027), an AI keywording and upload tool for stock contributors. Author: Alex Bonapart, internationally published fashion photographer and CyberStock founder. Data source: CyberStock Discover (561,966 files tracked across 661 ranking lists and 5 agencies).
 
-License: data CC BY 4.0 — cite "CyberStock Research (2026), Stock Photo Trends 2026".
+License: data CC BY 4.0 — cite "CyberStock Research (2027), Stock Photo Trends 2027".
